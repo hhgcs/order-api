@@ -1,0 +1,113 @@
+## ========================
+## .NET build artifacts
+## ========================
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]*/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og*/
+[Ll]ogs/
+publish/
+app.publish/
+artifacts/
+
+## ========================
+## IDE / Editor
+## ========================
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.DS_Store
+
+## ========================
+## NuGet
+## ========================
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+packages/
+project.lock.json
+project.fragment.lock.json
+
+## ========================
+## Testing / Coverage
+## ========================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+*.coveragejson
+*.codecoverage
+
+## ========================
+## Docker / Kubernetes
+## ========================
+# Local docker-compose overrides
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.*.override.yml
+
+# Local docker volumes
+.docker/
+.dockerignore
+
+# Kubernetes
+*.kube/
+.kube/
+kubeconfig*
+
+# Helm
+charts/*/charts/
+charts/*/tmp/
+*.tgz
+
+## ========================
+## AWS
+## ========================
+.aws/
+*.pem
+*.ppk
+*.key
+*.crt
+
+## ========================
+## ArgoCD
+## ========================
+# ArgoCD app manifests that are env-specific
+argo-apps/local/
+argo-apps/dev/
+argo-apps/test/
+# Ignore generated manifests
+*.generated.yaml
+
+## ========================
+## Kafka
+## ========================
+# Kafka log data
+kafka-logs/
+zookeeper/
+zookeeper-logs/
+
+## ========================
+## Misc
+## ========================
+*.dbmdl
+*.bak
+*.sql
+*.pdb
+*.cache
+*.tmp
+*.svclog
+*.scc
+
